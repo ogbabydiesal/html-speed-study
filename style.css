@@ -30,7 +30,7 @@ audio {
 Notice how we reference "classes" in our html page
 */
 
-.header {
+#header {
   background-color:grey;
   margin:auto;
   width:50%;
@@ -51,7 +51,7 @@ Notice how we reference "classes" in our html page
   
 }
 
-.content_2 {
+#content_2 {
   background-color:AliceBlue;
   margin:auto;
   width:50%;
