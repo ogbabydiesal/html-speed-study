@@ -41,7 +41,13 @@ Notice how we reference "classes" in our html page
   margin:auto;
   width:50%;
   height:200px;
-  display:block;
+  display: flex;
+
+  /* This centers our sketch horizontally. */
+  justify-content: center;
+
+  /* This centers our sketch vertically. */
+  align-items: center;
   
 }
 
