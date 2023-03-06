@@ -4,9 +4,35 @@ body  {
 }
 
 p {
-  
+  margin:0;
+  text-align:center;
 }
 img {
-  width:200px;
+  margin:auto;
+  width:50%;
   border-radius:15px;
+}
+
+audio {
+  display:block;
+  margin:0;
+  width:50%;
+}
+
+.header {
+  background-color:grey;
+  margin:auto;
+  width:50%;
+}
+
+.content_1 {
+  background-color:lightgrey;
+  margin:auto;
+  width:50%;
+}
+
+.content_2 {
+  background-color:AliceBlue;
+  margin:auto;
+  width:50%;
 }
