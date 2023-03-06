@@ -36,11 +36,13 @@ Notice how we reference "classes" in our html page
   width:50%;
 }
 
-.content_1 {
+#content_1 {
   background-color:lightgrey;
   margin:auto;
   width:50%;
   height:200px;
+  display:block;
+  
 }
 
 .content_2 {
