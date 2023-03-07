@@ -1,6 +1,4 @@
 let mySound;
-let elt = document.querySelector('content_1');
-
 
 function preload() {
   soundFormats('mp3');
