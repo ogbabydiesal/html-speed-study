@@ -1,4 +1,5 @@
 let mySound;
+let counter = 0;
 
 function preload() {
   soundFormats('mp3');
@@ -6,8 +7,9 @@ function preload() {
 }
 
 function setup() {
+  frameRate(1);
   let cnv = createCanvas(100, 100);
-  cnv.parent('content_1');
+  cnv.parent('p5');
   cnv.mousePressed(canvasPressed);
   background(220);
   
@@ -15,6 +17,10 @@ function setup() {
   
 }
 
+function draw () {
+  counter += 1;
+  console.log(counter);
+}
 function canvasPressed() {
   // playing a sound file on a user gesture
   // is equivalent to `userStartAudio()`
