@@ -21,9 +21,15 @@ img {
 }
 
 audio {
-  display:flex;
-  margin:auto;
+  display:block;
   width:100%;
+  
+}
+
+audy {
+  
+  width:100%;
+  display:block;
 }
 
 /*
@@ -41,7 +47,7 @@ Notice how we reference "classes" in our html page
   margin:auto;
   width:50%;
   height:200px;
-  display: flex;
+  display: block;
 
   /* This centers our sketch horizontally. */
   justify-content: center;
