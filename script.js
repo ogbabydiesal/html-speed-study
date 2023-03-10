@@ -1,26 +1,26 @@
 let mySound;
 let counter = 0;
-let x = document.getElementById("myAudio");
+let x;
 
 function setup() {
-  frameRate(1);
-  let cnv = createCanvas(100, 100);
+  frameRate(10);
+  let cnv = createCanvas(200, 100);
   cnv.parent('p5');
   //cnv.mousePressed(canvasPressed);
   background(220);
-  
+  x = document.getElementById("myAudio");
   text('tap here to play', 10, 20);
   
 }
 
 function draw () {
-  counter += 1;
+  counter += 2;
   console.log(counter);
 }
 function playAudio() {
-  // playing a sound file on a user gesture
-  // is equivalent to `userStartAudio()`
-  //mySound.play();
   x.play();
-  console.log('haha')
+  let haha = 
+  x.playbackRate = 
+  
+  console.log(x)
 }
