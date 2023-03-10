@@ -1,7 +1,7 @@
 let mySound;
 let counter = 0;
 let x;
-
+let playing = false;
 function setup() {
   frameRate(10);
   let cnv = createCanvas(200, 100);
@@ -14,13 +14,14 @@ function setup() {
 }
 
 function draw () {
-  counter += 2;
-  console.log(counter);
+  //counter += 2;
+  //console.log(counter);
+  if (playing) {
+    console.log('ye')
+    x.playbackRate = random(.1, 4) ;
+  }
 }
 function playAudio() {
   x.play();
-  let haha = 
-  x.playbackRate = 
-  
-  console.log(x)
+  playing = true;
 }
