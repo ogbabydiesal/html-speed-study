@@ -1,5 +1,6 @@
 let x;
 let fr;
+let b;
 
 //checks to see if the audio player is playing or not :)
 function isPlaying(audelem) { 
@@ -12,12 +13,15 @@ function setup() {
   background(200);
   cnv.parent('colorBlock');
   x = document.getElementById("myAudio");
+  b = document.getElementById("colorBlock");
   fr = random(1, 10);
 }
 
 function draw () {
   if (isPlaying(x)) {
-    x.playbackRate = random(.1, 4) ;
+    x.playbackRate = random(.1, 4);
+    console.log("rgb(" + random(0,255) + ", 191, 255)");
+    b.style.backgroundColor = "rgb(" + toString(random(.1,4)) + ", 191, 255)";
   }
 }
 
