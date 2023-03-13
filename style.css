@@ -39,7 +39,6 @@ Notice how we reference "classes" in our html page
 */
 
 
-
 #main {
   text-align:center;
   background-color:lightgrey;
@@ -59,6 +58,11 @@ Notice how we reference "classes" in our html page
 #colorBlock {
   background-color:AliceBlue;
   margin:auto;
-  width:50%;
+  width:200px;
+  height:200px;
   border-radius:15px;
+  -webkit-transition: background-color .5s ease-in;
+  -moz-transition: background-color .5s ease-in;
+  -o-transition: background-color .5s ease-in;
+  transition: background-color .5s ease-in;
 }
