@@ -2,21 +2,25 @@ let mySound;
 let counter = 0;
 let x;
 let playing = false;
+
+
+//checks to see if the audio player is playing or not :)
+function isPlaying(audelem) { 
+  return !audelem.paused; 
+}
+
 function setup() {
   frameRate(10);
   let cnv = createCanvas(200, 100);
   cnv.parent('p5');
-  //cnv.mousePressed(canvasPressed);
-  background(220);
   x = document.getElementById("myAudio");
-  text('tap here to play', 10, 20);
   
 }
 
 function draw () {
   //counter += 2;
   //console.log(counter);
-  if (playing) {
+  if (isPlaying(myAudio)) {
     console.log('ye')
     x.playbackRate = random(.1, 4) ;
   }
