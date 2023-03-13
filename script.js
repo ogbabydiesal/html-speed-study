@@ -18,7 +18,8 @@ function setup() {
 function draw () {
   if (isPlaying(x)) {
     let rando = random(0, 99);
-    x.playbackRate = map(rando, 0, 99, .1, 4);
+    x.playbackRate = Math.pow(2, map(rando, 0, 99, -3, 3));
+    console.log(x.playbackRate);
     b.style.backgroundColor = "rgb(255," + (255 - map(rando, 0, 99, 0, 255)) +", 255)";    
   }
 }
