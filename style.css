@@ -16,6 +16,8 @@ p {
   margin:0;
   text-align:center;
   padding-bottom:15px;
+  font-family:cursive;
+  color:red;
 }
 
 img {
@@ -59,11 +61,14 @@ Notice how we reference "classes" in our html page
   box-shadow: 2px 2px 12px 1px white;
   color:Lime;
   padding-top:30px;
+  width:50%;
   
 }
 
-#content_2 {
+#colorBlock {
   background-color:AliceBlue;
   margin:auto;
   width:50%;
+  height:100px;
+  border-radius:15px;
 }

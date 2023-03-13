@@ -8,7 +8,9 @@ function isPlaying(audelem) {
 
 function setup() {
   frameRate(1);
-  let cnv = createCanvas(1, 1);
+  let cnv = createCanvas(200, 200);
+  background(200);
+  cnv.parent('colorBlock');
   x = document.getElementById("myAudio");
   fr = random(1, 10);
 }
