@@ -19,15 +19,8 @@ function setup() {
 
 function draw () {
   if (isPlaying(x)) {
-    x.playbackRate = random(.1, 4);
-    console.log("rgb(" + random(0,255) + ", 191, 255)");
-    b.style.backgroundColor = "rgb(255," + random(0,255) +", 255)";
-    
+    let rando = random(0, 99);
+    x.playbackRate = map(rando, 0, 99, .1, 4);
+    b.style.backgroundColor = "rgb(255," + map(rando, 0, 99, 0, 255) +", 255)";    
   }
-}
-
-//not using
-function playAudio() {
-  x.play();
-  playing = true;
 }

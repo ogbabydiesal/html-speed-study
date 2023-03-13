@@ -56,13 +56,15 @@ Notice how we reference "classes" in our html page
 }
 
 #colorBlock {
-  background-color:AliceBlue;
+  background-color:pink;
   margin:auto;
-  width:200px;
+  width:90%;
+ 
   height:200px;
   border-radius:15px;
-  -webkit-transition: background-color .5s ease-in;
-  -moz-transition: background-color .5s ease-in;
-  -o-transition: background-color .5s ease-in;
-  transition: background-color .5s ease-in;
+  box-shadow: 2px 2px 12px 1px white;
+  -webkit-transition: background-color 1.5s ease-in;
+  -moz-transition: background-color 1.5s ease-in;
+  -o-transition: background-color 1.5s ease-in;
+  transition: background-color 1.5s ease-in;
 }
