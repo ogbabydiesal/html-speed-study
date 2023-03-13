@@ -1,8 +1,5 @@
-let mySound;
-let counter = 0;
 let x;
-let playing = false;
-
+let fr;
 
 //checks to see if the audio player is playing or not :)
 function isPlaying(audelem) { 
@@ -10,10 +7,10 @@ function isPlaying(audelem) {
 }
 
 function setup() {
-  frameRate(10);
+  frameRate(1);
   let cnv = createCanvas(1, 1);
-  cnv.parent('p5');
   x = document.getElementById("myAudio");
+  fr = random(1, 10);
 }
 
 function draw () {

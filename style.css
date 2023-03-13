@@ -4,15 +4,20 @@ Play with margin and padding, colors and width to see the effects on the page.
 
 */
 
+
+
 body  {
   margin:0;
   padding:0;
+  background-color:black;
 }
 
 p {
   margin:0;
   text-align:center;
+  padding-bottom:15px;
 }
+
 img {
   margin:auto;
   width:50%;
@@ -22,37 +27,38 @@ img {
 
 audio {
   display:block;
-  width:100%;
+  padding-top:25px;
+  padding-bottom:25px;
+  width:75%;
+  margin:auto;
   
 }
 
-audy {
-  
-  width:100%;
-  display:block;
-}
 
 /*
 Notice how we reference "classes" in our html page
 */
 
-#header {
-  background-color:grey;
-  margin:auto;
-  width:50%;
-}
 
-#content_1 {
-  background-color:lightgrey;
-  margin:auto;
-  width:50%;
-  display: block;
+
+#main {
+  
 
   /* This centers our sketch horizontally. */
-  justify-content: center;
+  
 
-  /* This centers our sketch vertically. */
-  align-items: center;
+  text-align:center;
+  background-color:lightgrey;
+  border-radius: 15px;
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  box-shadow: 2px 2px 12px 1px white;
+  color:Lime;
+  padding-top:30px;
   
 }
 
