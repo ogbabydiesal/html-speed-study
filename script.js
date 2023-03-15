@@ -23,6 +23,5 @@ function draw () {
     let rando = random(0, 99);
     x.playbackRate = map(rando, 0, 99, .1, 4);
     b.style.backgroundColor = "rgb(255," + (255 - map(rando, 0, 99, 0, 255)) +", 255)";
-    //b.style.backgrooundColor = "rgb(" + rando + ", 0, 0)"
   }
 }
