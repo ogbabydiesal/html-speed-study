@@ -33,7 +33,13 @@ audio {
   
 }
 
-
+p {
+  margin:0;
+  text-align:center;
+  padding-bottom:15px;
+  font-family:cursive;
+  color:blue;
+}
 /*
 Notice how we reference "classes" in our html page
 */
