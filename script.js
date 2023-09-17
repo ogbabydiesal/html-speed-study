@@ -7,17 +7,14 @@ function isPlaying(audelem) {
   return !audelem.paused; 
 }
 
-function setup() {
+window.onload = function () {
+  // Your code here
   x = document.querySelector(".myAudio");
   b = document.querySelector(".colorBlock"); 
-  
-}
-
-setup();
-
+  setInterval(draw, 1000);
+};
 
 function draw () {
-  try {
     if (isPlaying(x)) {
       //let rando = random(0, 99);
       x.playbackRate = (Math.random() * 3.9) + .1; //chooses a random number between .1 and 4.0
@@ -27,14 +24,8 @@ function draw () {
     }
     else {
       b.style.backgroundColor = "blue"
-    }
-  }
-  catch(error) {}
-    
+    } 
 }
-
-setInterval(draw, 1000);
-
 
 
 
