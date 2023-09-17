@@ -1,29 +1,26 @@
-let x;
-let b;
+let soundy;
+let backy;
 
 //checks to see if the audio player is playing or not :)
-//works for a video or audio player
 function isPlaying(audelem) { 
   return !audelem.paused; 
 }
 
-window.onload = function () {
-  // Your code here
-  x = document.querySelector(".myAudio");
-  b = document.querySelector(".colorBlock"); 
-  setInterval(draw, 1000);
+window.onload = function() {
+  soundy = document.querySelector(".myAudio");
+  backy = document.querySelector(".colorBlock"); 
+  setInterval(update, 1000);
 };
 
-function draw () {
-    if (isPlaying(x)) {
-      //let rando = random(0, 99);
-      x.playbackRate = (Math.random() * 3.9) + .1; //chooses a random number between .1 and 4.0
+function update() {
+    if (isPlaying(soundy)) {
+      soundy.playbackRate = (Math.random() * 3.9) + .1; //chooses a random number between .1 and 4.0
     }
-    if (x.playbackRate > 2) {
-      b.style.backgroundColor = "red";
+    if(soundy.playbackRate > 2) {
+      backy.style.backgroundColor = "red";
     }
     else {
-      b.style.backgroundColor = "blue"
+      backy.style.backgroundColor = "blue"
     } 
 }
 
