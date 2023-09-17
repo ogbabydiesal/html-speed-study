@@ -6,44 +6,8 @@ Play with margin and padding, colors and width to see the effects on the page.
 body  {
   margin:0;
   padding:0;
-  background-color:black;
+  background-color:whitesmoke;
 }
-
-p {
-  margin:0;
-  text-align:center;
-  padding-bottom:15px;
-  font-family:cursive;
-  color:red;
-}
-
-img {
-  margin:auto;
-  width:50%;
-  display:block;
-  border-radius:15px;
-}
-
-.myAudio {
-  display:block;
-  padding-top:25px;
-  padding-bottom:25px;
-  width:95%;
-  margin:auto;
-  
-}
-
-p {
-  margin:0;
-  text-align:center;
-  padding-bottom:15px;
-  font-family:cursive;
-  color:blue;
-}
-/*
-Notice how we reference "classes" in our html page
-*/
-
 
 #main {
   text-align:center;
@@ -56,16 +20,37 @@ Notice how we reference "classes" in our html page
   -ms-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
   box-shadow: 2px 2px 12px 1px white;
-  color:Lime;
   padding-top:30px;
-  width:300px;  
+  width:300px;
+  box-shadow: 5px 5px 6px grey;
+}
+
+img {
+  margin:auto;
+  width:50%;
+  display:block;
+  border-radius:15px;
+}
+
+p {
+  margin:0;
+  text-align:center;
+  padding-bottom:15px;
+  font-family:cursive; 
+}
+
+.myAudio {
+  display:block;
+  padding-top:25px;
+  padding-bottom:25px;
+  width:90%;
+  margin:auto;  
 }
 
 .colorBlock {
   background-color:pink;
   margin:auto;
   width:90%;
- 
   height:200px;
   border-radius:15px;
   box-shadow: 2px 2px 12px 1px white;
