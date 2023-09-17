@@ -8,10 +8,8 @@ function isPlaying(audelem) {
 }
 
 function setup() {
-  noCanvas();
-  frameRate(1);
   x = document.querySelector(".myAudio");
-  b = document.querySelector(".colorBlock");
+  b = document.querySelector(".colorBlock"); 
   
 }
 
@@ -31,3 +29,8 @@ function draw () {
     }
   }
 }
+
+
+
+
+
