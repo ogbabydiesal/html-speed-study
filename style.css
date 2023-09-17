@@ -24,11 +24,11 @@ img {
   border-radius:15px;
 }
 
-audio {
+.myAudio {
   display:block;
   padding-top:25px;
   padding-bottom:25px;
-  width:75%;
+  width:95%;
   margin:auto;
   
 }
@@ -58,10 +58,10 @@ Notice how we reference "classes" in our html page
   box-shadow: 2px 2px 12px 1px white;
   color:Lime;
   padding-top:30px;
-  width:50%;  
+  width:300px;  
 }
 
-#colorBlock {
+.colorBlock {
   background-color:pink;
   margin:auto;
   width:90%;

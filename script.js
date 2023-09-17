@@ -12,8 +12,8 @@ function isPlaying(audelem) {
 function setup() {
   noCanvas();
   frameRate(1);
-  x = document.getElementById("myAudio");
-  b = document.getElementById("colorBlock");
+  x = document.querySelector(".myAudio");
+  b = document.getElementById(".colorBlock");
   
   
 }
@@ -22,6 +22,7 @@ function draw () {
   if (isPlaying(x)) {
     let rando = random(0, 99);
     x.playbackRate = map(rando, 0, 99, .1, 4);
+    console.log(x.playbackRate);
     b.style.backgroundColor = "rgb(255," + (255 - map(rando, 0, 99, 0, 255)) +", 255)";
   }
 }
