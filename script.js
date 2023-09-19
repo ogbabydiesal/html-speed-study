@@ -5,13 +5,15 @@ let backy;
 function isPlaying(audelem) { 
   return !audelem.paused; //returns true or false  
 }
-
+//opion command j 
 window.onload = function() {
   soundy = document.querySelector(".myAudio");
   //soundy.preservesPitch = false;
   backy = document.querySelector(".colorBlock"); 
   setInterval(update, 1000);
 };
+
+//console.log('hey whatsup');
 
 function update() {
     if (isPlaying(soundy)) {
@@ -25,6 +27,11 @@ function update() {
     } 
 }
 
+/*
+if(5 > 3) {
+  console.log("yes correct!");
+}
+*/
 
 
 
