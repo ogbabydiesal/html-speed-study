@@ -28,7 +28,7 @@ function update() {
 }
 
 /*
-if(5 > 3) {
+if (5 > 3) {
   console.log("yes correct!");
 }
 */
