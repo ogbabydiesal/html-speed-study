@@ -5,7 +5,8 @@ let backy;
 function isPlaying(audelem) { 
   return !audelem.paused; //returns true or false  
 }
-//opion command j 
+
+//option +  command +j 
 window.onload = function() {
   soundy = document.querySelector(".myAudio");
   //soundy.preservesPitch = false;
