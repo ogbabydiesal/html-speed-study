@@ -8,7 +8,7 @@ function isPlaying(audelem) {
 //opion command j 
 window.onload = function() {
   soundy = document.querySelector(".myAudio");
-  soundy.preservesPitch = false;
+  //soundy.preservesPitch = false;
   backy = document.querySelector(".colorBlock"); 
   setInterval(update, 1000);
 };
