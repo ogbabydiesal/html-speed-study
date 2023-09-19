@@ -3,7 +3,7 @@ let backy;
 
 //checks to see if the audio player is playing or not :)
 function isPlaying(audelem) { 
-  return !audelem.paused; 
+  return !audelem.paused; //returns true or false  
 }
 
 window.onload = function() {
