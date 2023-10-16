@@ -6,15 +6,13 @@ function isPlaying(audelem) {
   return !audelem.paused; //returns true or false  
 }
 
-//option +  command +j 
+//wait until page and all html elements load
 window.onload = function() {
   soundy = document.querySelector(".myAudio");
   //soundy.preservesPitch = false;
   backy = document.querySelector(".colorBlock"); 
   setInterval(update, 1000);
 };
-
-//console.log('hey whatsup');
 
 function update() {
     if (isPlaying(soundy)) {
@@ -27,12 +25,5 @@ function update() {
       backy.style.backgroundColor = "blue"
     } 
 }
-
-/*
-if (5 > 3) {
-  console.log("yes correct!");
-}
-*/
-
 
 
