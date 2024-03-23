@@ -27,4 +27,6 @@ function update() {
     } 
 }
 
-
+if (1 > 0) {
+  console.log('yep thats correct');
+}
