@@ -10,7 +10,8 @@ function isPlaying(audelem) {
 window.onload = function() {
   soundy = document.querySelector(".myAudio");
   //soundy.preservesPitch = false;
-  backy = document.querySelector(".colorBlock"); 
+  backy = document.querySelector(".colorBlock");
+  //executes the function called "update" every 1000 milliseconds
   setInterval(update, 1000);
 };
 
