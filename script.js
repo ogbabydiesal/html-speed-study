@@ -1,5 +1,4 @@
-let soundy;
-let backy;
+let soundy, backy;
 
 //checks to see if the audio player is playing or not :)
 function isPlaying(audelem) { 
