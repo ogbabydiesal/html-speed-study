@@ -8,7 +8,7 @@ function isPlaying(audelem) {
 //wait until page and all html elements load
 window.onload = function() {
   soundy = document.querySelector(".myAudio");
-  //soundy.preservesPitch = false;
+  soundy.preservesPitch = false;
   backy = document.querySelector(".colorBlock");
   //executes the function called "update" every 1000 milliseconds
   setInterval(update, 2000);
