@@ -8,7 +8,7 @@ function isPlaying(audelem) {
 //wait until page and all html elements load
 window.onload = function() {
   soundy = document.querySelector(".myAudio");
-  soundy.preservesPitch = false;
+  //soundy.preservesPitch = false;
   backy = document.querySelector(".colorBlock");
   //executes the function called "update" every 1000 milliseconds
   setInterval(update, 2000);
@@ -16,7 +16,7 @@ window.onload = function() {
 
 function update() {
     if (isPlaying(soundy)) {
-      soundy.playbackRate = (Math.random() * 1.9) + .1; //chooses a random number between .1 and 4.0
+      soundy.playbackRate = (Math.random() * 3.9) + .1; //chooses a random number between .1 and 4.0
     }
     if(soundy.playbackRate > 2) {
       backy.style.backgroundColor = "red";
