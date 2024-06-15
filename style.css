@@ -44,7 +44,7 @@ p {
   background-color:blue;
   margin:auto;
   width:90%;
-  height:100px;
+  height:200px;
   border-radius:15px;
   box-shadow: 2px 2px 12px 1px white;
   -webkit-transition: background-color 1.5s ease-in;
