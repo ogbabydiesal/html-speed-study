@@ -11,7 +11,7 @@ window.onload = function() {
   //soundy.preservesPitch = false;
   backy = document.querySelector(".colorBlock");
   //executes the function called "update" every 1000 milliseconds
-  setInterval(update, 2000);
+  setInterval(update, 1000);
 };
 
 function update() {
