@@ -1,4 +1,6 @@
-let soundy, backy;
+let soundy1,soundy2,soundy3,soundy4, backy;
+
+let sounfileplayers = [];
 
 //checks to see if the audio player is playing or not :)
 function isPlaying(audelem) { 
@@ -7,7 +9,10 @@ function isPlaying(audelem) {
 
 //wait until page and all html elements load
 window.onload = function() {
-  soundy = document.querySelector(".myAudio");
+  soundy1 = document.querySelector(".myAudio1");
+  soundy2 = document.querySelector(".myAudio2");
+  soundy3 = document.querySelector(".myAudio3");
+  soundy4 = document.querySelector(".myAudio4");
   //soundy.preservesPitch = false;
   backy = document.querySelector(".colorBlock");
   //executes the function called "update" every 1000 milliseconds
