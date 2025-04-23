@@ -16,7 +16,7 @@ window.onload = function() {
 
 function update() {
     if (isPlaying(soundy)) {
-      soundy.playbackRate = (Math.random() * 2.0) + .1;   //chooses a random number between .1 and 4.0
+      soundy.playbackRate = (Math.random() * 4.0) + .1;   //chooses a random number between .1 and 4.0
     }
     if(soundy.playbackRate > 2) {
       backy.style.backgroundColor = "red";
